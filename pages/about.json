@@ -1,0 +1,71 @@
+{
+  "seo": {
+    "title": "About Riaz Counseling | Mental Health Services in Houston, TX",
+    "description": "Founded in 2021 by Dr. Manahil Riaz, Riaz Counseling is a team of 25+ therapists serving Houston, Sugar Land, and The Woodlands with evidence-based care."
+  },
+  "intro": {
+    "title": "About Us",
+    "subtitle": "Exploring various psychological concepts, theories, and research findings in an accessible way."
+  },
+  "story": {
+    "title": "Our Story",
+    "paragraphs": [
+      "Riaz Counseling was established in 2021 by Dr. Manahil Riaz. What started as a single therapist's vision has grown into a practice with over 25 specialists dedicated to serving the Houston community.",
+      "Dr. Riaz brings over 15 years of experience from prison systems, private practices, and community health clinics, specializing in anxiety, depression, and trauma while also addressing teen and parenting issues.",
+      "Our practice offers a range of services to individuals seeking support and guidance. We are dedicated to providing a safe and welcoming environment where every client is treated with utmost respect and dignity."
+    ]
+  },
+  "stats": [
+    { "value": "50+", "label": "Years of Combined Experience" },
+    { "value": "1,000+", "label": "Clients Served" },
+    { "value": "95%", "label": "Response Rate Within 5 Days" }
+  ],
+  "philosophy": {
+    "title": "Our Philosophy",
+    "text": "We believe that each person's experiences and struggles are unique. Treatment is individualized because we understand that there is no one-size-fits-all approach to healing. Our team is committed to meeting you where you are and walking alongside you on your journey to emotional wellness."
+  },
+  "whoWeServe": {
+    "title": "Who We Serve",
+    "groups": ["Teenagers", "Adults", "Couples", "Families"]
+  },
+  "specializations": {
+    "title": "Our Specializations",
+    "items": [
+      "Depression & Anxiety",
+      "Anger Management",
+      "Parenting & Teens",
+      "Life Transitions",
+      "EMDR Therapy",
+      "Grief & Loss",
+      "Minority Issues",
+      "College & Career Guidance",
+      "LGBTQIA+ Issues",
+      "Self-Esteem & Identity"
+    ]
+  },
+  "modalities": {
+    "title": "Therapeutic Modalities",
+    "items": [
+      "Cognitive Behavioral Therapy (CBT)",
+      "Dialectical Behavior Therapy (DBT)",
+      "EMDR",
+      "Internal Family Systems (IFS)",
+      "Grief & Trauma-Informed Care"
+    ]
+  },
+  "locations": {
+    "title": "Our Locations",
+    "subtitle": "Three offices across the Houston area, plus telehealth statewide.",
+    "items": [
+      { "name": "Houston Galleria", "address": "5353 W Alabama St STE 570, Houston, TX 77056", "mapUrl": "https://share.google/404H46bpPwluwx4w7" },
+      { "name": "Sugar Land", "address": "1600 Hwy 6 STE 130, Sugar Land, TX 77478", "mapUrl": "https://share.google/El62Zcurg7pz9aUVK" },
+      { "name": "The Woodlands", "address": "2001 Timberloch Pl Suite 500, The Woodlands, TX 77380", "mapUrl": "https://share.google/2Y3671ykOAt4D4M4a" },
+      { "name": "Online / Telehealth", "address": "Available statewide in Texas", "mapUrl": "" }
+    ]
+  },
+  "cta": {
+    "title": "Your Journey to Emotional Wellness Starts Here",
+    "subtitle": "Take the first step today. Schedule a free 15-minute consultation.",
+    "buttonText": "Get Started"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "seo": {
+    "title": "Therapy Pricing & Insurance | Riaz Counseling",
+    "description": "Transparent pricing for quality mental health care in Houston, TX. We accept most major insurance plans including Aetna, BCBS, Cigna, and offer affordable options via interns."
+  },
+  "intro": {
+    "title": "Pricing & Services",
+    "subtitle": "Transparent pricing for quality mental health care. We accept most major insurance plans and offer affordable options for everyone."
+  },
+  "tiers": [
+    {
+      "name": "Clinical Interns",
+      "rate": "$45 - $95",
+      "per": "55 min session",
+      "description": "Supervised by Dr. Manahil Riaz, LPC-Supervisor. Pursuing master's degrees toward LPC-Associate licensure.",
+      "features": ["Individual therapy", "Supervised sessions", "Evidence-based approaches", "Most affordable option"],
+      "highlight": false
+    },
+    {
+      "name": "LPC-Associates & LMSWs",
+      "rate": "$95 - $130",
+      "per": "55 min session",
+      "description": "LPC-Associates hold advanced graduate degrees and have passed rigorous national exams to provide dedicated, high-quality therapy. LMSWs possess comprehensive graduate-level training focused on evidence-based mental health interventions and holistic, client-centered care. Supervised by Dr. Riaz and Gary Harrel, LCSW-Supervisor.",
+      "features": ["Individual & couples therapy", "Supervised sessions", "Specialized training", "Insurance accepted"],
+      "highlight": true
+    },
+    {
+      "name": "Fully Licensed Therapists",
+      "rate": "$135 - $250",
+      "per": "55 min session",
+      "description": "State-licensed professionals with extensive training and years of clinical experience.",
+      "features": ["All therapy types", "Advanced specializations", "EMDR, IFS, DBT", "Insurance accepted"],
+      "highlight": false
+    }
+  ],
+  "additionalServices": {
+    "title": "Additional Services",
+    "items": [
+      { "name": "Couples Therapy", "rate": "$250", "per": "55 min session" },
+      { "name": "Groups & Families", "rate": "$35 - $45", "per": "per person / hour" }
+    ]
+  },
+  "insurance": {
+    "title": "Insurance We Accept",
+    "text": "We can verify your insurance if you choose to utilize it. Affordable options are available for uninsured and underinsured individuals."
+  },
+  "notListed": {
+    "title": "Don't See Your Insurance?",
+    "paragraphs": [
+      "We provide superbills that you can submit to your insurance for reimbursement.",
+      "Through our counseling interns, we also offer discounted services to ensure affordability for all."
+    ]
+  },
+  "cta": {
+    "title": "Questions About Pricing?",
+    "text": "Contact us for a free 15-minute consultation. We'll verify your insurance and discuss the best options for you.",
+    "buttonText": "Contact Us"
+  }
+}

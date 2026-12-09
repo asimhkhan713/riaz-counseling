@@ -1,0 +1,53 @@
+{
+  "seo": {
+    "title": "Our Team of Therapists & Psychiatry | Riaz Counseling Houston",
+    "description": "Meet our team of 25+ licensed therapists, LPC-Associates, LMSWs, and clinical interns, plus psychiatric evaluation and medication management, serving Houston, Sugar Land, The Woodlands, and online across Texas."
+  },
+  "intro": {
+    "title": "Our Team",
+    "subtitle": "Meet our team of licensed therapists, associates, and clinical interns dedicated to your mental health."
+  },
+  "licensed": {
+    "title": "Fully Licensed Therapists",
+    "description": "State-licensed professionals with extensive training and years of clinical experience."
+  },
+  "associates": {
+    "title": "LPC-Associates & LMSWs",
+    "description": "LPC-Associates hold advanced graduate degrees and have passed rigorous national exams to provide dedicated, high-quality therapy. LMSWs possess comprehensive graduate-level training focused on evidence-based mental health interventions and holistic, client-centered care."
+  },
+  "interns": {
+    "title": "Clinical Interns",
+    "description": "Masters-level graduate students pursuing licensure, offering affordable supervised care."
+  },
+  "psychiatry": {
+    "eyebrow": "Psychiatry",
+    "title": "Medication Management, Alongside Your Therapy",
+    "intro": "Some concerns respond best to therapy and medication together. Our psychiatry service offers evaluations and prescribing for adults and teens, coordinated with the therapist you already see at Riaz Counseling.",
+    "services": [
+      {
+        "title": "Psychiatric Evaluations",
+        "description": "A thorough assessment of your symptoms, history, and goals to clarify diagnosis and decide whether medication is the right fit for you.",
+        "offeredByProvider": true
+      },
+      {
+        "title": "Medication Management",
+        "description": "Ongoing prescribing and monitoring, with adjustments made carefully over time and side effects reviewed at every visit.",
+        "offeredByProvider": true
+      },
+      {
+        "title": "Coordinated With Your Therapist",
+        "description": "Your prescriber and your Riaz Counseling therapist stay in step, so medication and talk therapy work toward the same plan.",
+        "offeredByProvider": false
+      }
+    ],
+    "providersTitle": "Our Psychiatry Providers",
+    "providersSubtitle": "Prescribers licensed in Texas, available in our offices and online.",
+    "buttonText": "Ask About Psychiatry",
+    "callPrompt": "Questions about psychiatry? Call us at"
+  },
+  "cta": {
+    "title": "Ready to Meet Your Therapist?",
+    "subtitle": "Schedule your free 15-minute consultation today.",
+    "buttonText": "Get Started"
+  }
+}

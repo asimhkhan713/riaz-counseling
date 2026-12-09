@@ -1,0 +1,67 @@
+{
+  "hero": {
+    "label": "Mental Health Counseling in Houston, TX",
+    "title": "Therapists Serving Houston, Sugar Land, The Woodlands & Texas",
+    "subtitle": "Connecting you with the right therapists for your unique health needs. Start your journey to emotional wellness today.",
+    "primaryCtaText": "Get Started",
+    "secondaryCtaText": "Learn More"
+  },
+  "services": {
+    "label": "Therapy Services",
+    "title": "Houston's Leading Mental Health Services",
+    "items": [
+      { "title": "Individual Therapy", "description": "A collaborative process between you and your therapist, commonly known as psychotherapy, talk therapy, or counseling. Personalized support for your unique journey.", "image": "/images/service-individual.png" },
+      { "title": "Couples Therapy", "description": "Relationships can be tough for everyone. Our experienced therapists for couples help you rebuild communication, trust, and connection.", "image": "/images/service-couples.png" },
+      { "title": "Family Therapy", "description": "Psychological counseling that helps family members improve communication and resolve conflicts. Typically conducted with 3 or more members in one session.", "image": "/images/service-family.png" }
+    ]
+  },
+  "specializations": {
+    "label": "Our Specializations",
+    "title": "Expert Care Across a Range of Mental Health Needs",
+    "items": [
+      { "title": "Depression & Anxiety", "description": "Evidence-based approaches like CBT to help you understand and manage these conditions, promoting long-term health and wellness." },
+      { "title": "Anger Management", "description": "Effective strategies for managing and expressing anger constructively. Discover root causes and develop healthier coping mechanisms." },
+      { "title": "Parenting & Teens", "description": "Guidance and support to promote stronger family relationships. Learn communication and coping strategies for adolescence." },
+      { "title": "Life Transitions", "description": "Navigate career changes, relocation, and other life transitions with resilience. Discover tools to embrace new beginnings." },
+      { "title": "EMDR Therapy", "description": "Specialized therapy designed to reduce distress associated with traumatic memories. A transformative, evidence-based healing process." },
+      { "title": "Grief & Loss", "description": "A compassionate, safe space to navigate complex emotions related to grief and death, helping you find healing and resilience." },
+      { "title": "Minority Issues", "description": "Culturally sensitive support addressing unique mental health challenges faced by minority communities. Understanding and empowerment." },
+      { "title": "College & Career", "description": "Make informed decisions about education and career paths. Self-discovery guidance ensuring alignment with personal goals." },
+      { "title": "LGBTQIA+ Issues", "description": "Affirming and inclusive support. Explore your identity, embrace challenges, and find acceptance in a friendly environment." }
+    ]
+  },
+  "whyTherapy": {
+    "label": "Importance of Therapy",
+    "title": "Why Therapy Matters",
+    "mentalHealth": {
+      "title": "Mental Health",
+      "description": "A safe space for self-exploration and expression. Therapy empowers you to address challenges, manage stress, and promote resilience."
+    },
+    "personalDevelopment": {
+      "title": "Personal Development",
+      "description": "A journey of personal growth and self-discovery. Our therapists help you reach your potential, build self-esteem, and manage transitions."
+    },
+    "relationships": {
+      "title": "Improving Relationships",
+      "description": "Enhance communication, understanding, and connection. Whether families, couples, or individuals, we work to strengthen your relationships."
+    }
+  },
+  "team": {
+    "label": "Our Therapists",
+    "title": "Meet the Team Behind Your Care",
+    "subtitle": "A passionate group of professionals united in our commitment to your well-being."
+  },
+  "faq": {
+    "label": "FAQ",
+    "title": "Frequently Asked Questions",
+    "subtitle": "Find answers to common questions about our counseling services, sessions, and policies."
+  },
+  "blog": {
+    "label": "Latest Blog Posts",
+    "title": "Stay Informed About Mental Health"
+  },
+  "cta": {
+    "title": "Don't Hesitate, Contact Us",
+    "subtitle": "Your journey to emotional wellness starts here. We offer a free 15-minute consultation to ensure we're the right fit for you."
+  }
+}
