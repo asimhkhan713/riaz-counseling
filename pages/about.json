@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "About Riaz Counseling | Mental Health Services in Houston, TX",
-    "description": "Founded in 2021 by Dr. Manahil Riaz, Riaz Counseling is a team of 25+ therapists serving Houston, Sugar Land, and The Woodlands with evidence-based care."
+    "description": "Founded in 2021 by Dr. Manahil Riaz, Riaz Counseling is a team of 25+ therapists serving Houston, Sugar Land, and The Woodlands with evidence-based care"
   },
   "intro": {
     "title": "About Us",
@@ -16,9 +16,18 @@
     ]
   },
   "stats": [
-    { "value": "50+", "label": "Years of Combined Experience" },
-    { "value": "1,000+", "label": "Clients Served" },
-    { "value": "95%", "label": "Response Rate Within 5 Days" }
+    {
+      "value": "50+",
+      "label": "Years of Combined Experience"
+    },
+    {
+      "value": "1,000+",
+      "label": "Clients Served"
+    },
+    {
+      "value": "95%",
+      "label": "Response Rate Within 5 Days"
+    }
   ],
   "philosophy": {
     "title": "Our Philosophy",
@@ -26,7 +35,12 @@
   },
   "whoWeServe": {
     "title": "Who We Serve",
-    "groups": ["Teenagers", "Adults", "Couples", "Families"]
+    "groups": [
+      "Teenagers",
+      "Adults",
+      "Couples",
+      "Families"
+    ]
   },
   "specializations": {
     "title": "Our Specializations",
@@ -57,15 +71,31 @@
     "title": "Our Locations",
     "subtitle": "Three offices across the Houston area, plus telehealth statewide.",
     "items": [
-      { "name": "Houston Galleria", "address": "5353 W Alabama St STE 570, Houston, TX 77056", "mapUrl": "https://share.google/404H46bpPwluwx4w7" },
-      { "name": "Sugar Land", "address": "1600 Hwy 6 STE 130, Sugar Land, TX 77478", "mapUrl": "https://share.google/El62Zcurg7pz9aUVK" },
-      { "name": "The Woodlands", "address": "2001 Timberloch Pl Suite 500, The Woodlands, TX 77380", "mapUrl": "https://share.google/2Y3671ykOAt4D4M4a" },
-      { "name": "Online / Telehealth", "address": "Available statewide in Texas", "mapUrl": "" }
+      {
+        "name": "Houston Galleria",
+        "address": "5353 W Alabama St STE 570, Houston, TX 77056",
+        "mapUrl": "https://share.google/404H46bpPwluwx4w7"
+      },
+      {
+        "name": "Sugar Land",
+        "address": "1600 Hwy 6 STE 130, Sugar Land, TX 77478",
+        "mapUrl": "https://share.google/El62Zcurg7pz9aUVK"
+      },
+      {
+        "name": "The Woodlands",
+        "address": "2001 Timberloch Pl Suite 500, The Woodlands, TX 77380",
+        "mapUrl": "https://share.google/2Y3671ykOAt4D4M4a"
+      },
+      {
+        "name": "Online / Telehealth",
+        "address": "Available statewide in Texas"
+      }
     ]
   },
   "cta": {
     "title": "Your Journey to Emotional Wellness Starts Here",
     "subtitle": "Take the first step today. Schedule a free 15-minute consultation.",
     "buttonText": "Get Started"
-  }
+  },
+  "hideSections": []
 }
